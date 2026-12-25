@@ -1,0 +1,126 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 5%;
+    background-color: #0f766E;
+    /* padding-left: 25px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 15);
+}
+
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo-name {
+    color: white;
+    font-size: 800;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo-subtitle {
+    color: #22c55e;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #f9fafb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a:hover {
+    color: #22c55e;
+    transform: translateY(-5%);
+}
+
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-btn {
+    display: none;
+}
+/* Tablet and mobile */
+@media (max-width: 950px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    /* Show hamburger button */
+    .menu-btn {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        padding: 5px;
+    }
+
+    .menu-btn span {
+        width: 28px;
+        height: 3px;
+        background-color: white;
+        border-radius: 3px;
+    }
+
+    /* Hide links until clicked */
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .nav-links a {
+        padding: 14px 5px;
+        border-top: 1px solid #374151;
+        white-space: normal;
+    }
+
+    .nav-links .whatsapp-btn {
+        margin-top: 10px;
+        text-align: center;
+        border-top: none;
+    }
+
+    /* Open menu when checkbox is checked */
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
